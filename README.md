@@ -49,31 +49,70 @@ project/
 
 ## 💻 How to Run
 
-1. Clone the repository:
+### 1. Clone the repository
 
-```
+```bash
 git clone https://github.com/manjumedhasree/Google-Play-Store-Rating-Prediction-using-ML.git
 ```
 
-2. Install dependencies:
+### 2. Navigate to the project directory
 
-```
-pip install -r requirements.txt
-```
-
-3. Run the application:
-
-```
-python app.py
+```bash
+cd Google-Play-Store-Rating-Prediction-using-ML
 ```
 
-4. Open browser:
+### 3. Create a virtual environment
 
+```bash
+python -m venv venv
 ```
-http://localhost:5000
+
+### 4. Activate the virtual environment
+
+**Windows (PowerShell):**
+
+```powershell
+.\venv\Scripts\Activate.ps1
 ```
+
+**Linux / macOS:**
+
+```bash
+source venv/bin/activate
+```
+
+### 5. Install dependencies
+
+```bash
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+```
+
+### 6. Apply database migrations
+
+```bash
+python manage.py migrate
+```
+
+### 7. Run the application
+
+```bash
+python manage.py runserver
+```
+
+### 8. Open the application in your browser
+
+**Dashboard:**
+
+http://127.0.0.1:8000/
+
+**Rating Predictor:**
+
+http://127.0.0.1:8000/predictor/
 
 ---
+
+**Note:** Make sure Python is installed and added to your system PATH before running the application.
 
 ## 📌 Future Improvements
 
